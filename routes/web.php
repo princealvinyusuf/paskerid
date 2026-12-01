@@ -14,6 +14,7 @@ use App\Http\Controllers\FormHasilKonselingController;
 use App\Http\Controllers\LaporLokerController;
 use App\Http\Controllers\ProgramKemitraanCertificateController;
 use App\Http\Controllers\CompanyEvaluationSurveyController;
+use App\Http\Controllers\KlinikPemberiKerjaController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -57,6 +58,13 @@ Route::get('/cv-review', function () {
 Route::get('/career-boostday', [CareerBoostdayController::class, 'index'])->name('career-boostday.index');
 Route::post('/career-boostday/konsultasi', [CareerBoostdayController::class, 'store'])->name('career-boostday.store');
 Route::post('/career-boostday/konfirmasi-kehadiran', [CareerBoostdayController::class, 'confirmAttendance'])->name('career-boostday.confirm-attendance');
+
+// Klinik Pemberi Kerja (public)
+Route::get('/klinik-pemberi-kerja', [KlinikPemberiKerjaController::class, 'index'])
+    ->name('klinik-pemberi-kerja.index');
+Route::post('/klinik-pemberi-kerja', [KlinikPemberiKerjaController::class, 'store'])
+    ->middleware('throttle:10,1')
+    ->name('klinik-pemberi-kerja.store');
 
 // Form Hasil Konseling (public) - not linked in navbar
 Route::get('/form-hasil-konseling', [FormHasilKonselingController::class, 'index'])->name('form-hasil-konseling.index');
