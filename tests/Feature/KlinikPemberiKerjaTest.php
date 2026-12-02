@@ -14,7 +14,7 @@ class KlinikPemberiKerjaTest extends TestCase
     {
         $this->get('/klinik-pemberi-kerja')
             ->assertOk()
-            ->assertSee('Klinik Pemberi Kerja (KPK)')
+            ->assertSee('Karirhub HR Clinic')
             ->assertSee('KBLI 2025')
             ->assertSee('Aktivitas Badan Internasional dan Badan Ekstra Internasional Lainnya');
     }

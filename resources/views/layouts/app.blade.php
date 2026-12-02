@@ -740,7 +740,7 @@
                             </li>
                             <li>
                                 <a class="dropdown-item @if(request()->routeIs('klinik-pemberi-kerja.*')) active fw-bold @endif" href="{{ route('klinik-pemberi-kerja.index') }}">
-                                    Klinik Pemberi Kerja (KPK)
+                                    Karirhub HR Clinic
                                 </a>
                             </li>
                             <li><a class="dropdown-item @if(request()->routeIs('virtual-karir.index')) active fw-bold @endif" href="{{ route('virtual-karir.index') }}">Virtual Karir</a></li>

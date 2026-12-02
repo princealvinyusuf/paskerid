@@ -8,7 +8,7 @@
                 <div class="row align-items-center g-4">
                     <div class="col-md-8">
                         <span class="badge rounded-pill bg-white text-success mb-3">Layanan Pemberi Kerja</span>
-                        <h1 class="display-6 fw-bold mb-3">Klinik Pemberi Kerja (KPK)</h1>
+                        <h1 class="display-6 fw-bold mb-3">Karirhub HR Clinic</h1>
                         <p class="lead mb-0 opacity-90">Pendampingan Pemberi Kerja dalam Penggunaan KarirHub</p>
                     </div>
                     <div class="col-md-4 text-md-end">
